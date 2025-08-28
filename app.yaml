@@ -1,0 +1,6 @@
+kind: wasmer.io/App.v0
+name: Social
+owner: geraraguilar27
+package: .
+scaling:
+  mode: single_concurrency
